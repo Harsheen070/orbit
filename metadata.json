@@ -1,0 +1,6 @@
+{
+  "name": "OrbitIQ — AI-Powered Satellite Mission Planner",
+  "description": "AI-powered satellite mission planning platform. Generates orbit recommendations, payload suggestions, cost estimates, and mission reports from natural language objectives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
